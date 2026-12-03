@@ -56,7 +56,7 @@ DistSim lets you do all of that in 10 minutes on your laptop.
 ### Option 1: Clone and Install
 
 ```bash
-git clone https://github.com/hamidlabs/distsim.git
+git clone https://github.com/hamidxgh/distsim.git
 cd distsim
 bash install.sh
 ```
